@@ -55,3 +55,6 @@ O programa oferece um menu interativo com as seguintes opções:
 - **Modularização em C** (separação interface/implementação)
 - **Include guards**
 - **Validação de entrada e tratamento de erros**
+
+
+para funcionar basta dar um `gcc -Wall -Wextra main.c pilha.c -o calculadora` e depois um `./calculadora`
