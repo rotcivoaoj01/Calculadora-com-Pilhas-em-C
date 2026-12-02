@@ -1,5 +1,4 @@
-// LARA BATISTA GODOY
-// JOAO VICTOR SOUZA SANTOS
+
 #include <stdio.h>
 #include <stdlib.h>
 #include "pilha.h"  // Biblioteca própria com a implementação das pilhas (reais e operadores)
